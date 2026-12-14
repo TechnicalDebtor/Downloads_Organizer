@@ -29,11 +29,6 @@
 1. Скачайте проект или клонируйте репозиторий.
 2. Откройте `main.py` и проверьте значение `downloads_folder`:
 
-   ```python
-   downloads_folder = Path(r"C:\Users\IGOREK\Downloads")
-   ```
-
-   Укажите путь к своей папке загрузок. Либо замените строку на универсальный для Windows вариант:
 
    ```python
    downloads_folder = Path.home() / "Downloads"
